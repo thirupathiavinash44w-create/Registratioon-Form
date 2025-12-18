@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registration Form</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" role="main">
+  <div class="hero">
+    <h1>Online Registration Form</h1>
+    <p>Please fill out all required fields</p>
+  </div>
+
+  <div class="form-wrap">
+    <form id="regForm" novalidate>
+
+      <div class="field">
+        <label>Full Name <span class="required">*</span></label>
+        <input type="text" id="fullname" required minlength="3">
+      </div>
+
+      <div class="field">
+        <label>Email <span class="required">*</span></label>
+        <input type="email" id="email" required>
+      </div>
+
+      <div class="field">
+        <label>Phone <span class="required">*</span></label>
+        <input type="tel" id="phone" required>
+      </div>
+
+      <div class="field">
+        <label>Date of Birth <span class="required">*</span></label>
+        <input type="date" id="dob" required>
+      </div>
+
+      <div class="field">
+        <label>Gender <span class="required">*</span></label>
+        <div class="radios">
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label>Country</label>
+          <select id="country">
+            <option value="">Choose country</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Canada</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>City</label>
+          <input type="text" id="city">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>About</label>
+        <textarea id="about" rows="3"></textarea>
+      </div>
+
+      <div class="actions">
+        <button type="reset" class="btn secondary">Reset</button>
+        <button type="submit" class="btn">Submit</button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
